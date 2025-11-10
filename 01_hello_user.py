@@ -1,4 +1,5 @@
 import time
+import datetime
 
 print("Üdvözöllek a Python világában!")
 time.sleep(1)
@@ -7,7 +8,7 @@ name = input("Add meg a neved: ")
 
 age = int(input("Hány éves vagy? "))
 
-birth_year = 2025 - age
+birth_year = datetime.datetime.now().year - age
 
 time.sleep(1)
 print()
